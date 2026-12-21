@@ -14,6 +14,6 @@ EC2 Instance Creation
 
 
 ### Output
-public_ip - Public IP of the instance created.
-private_ip - private IP of the instance created.
-instance_id - Instance ID of the instance created.
+* public_ip - Public IP of the instance created.
+* private_ip - private IP of the instance created.
+* instance_id - Instance ID of the instance created.
